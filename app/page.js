@@ -2,10 +2,10 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-1 flex-col items-center justify-center bg-zinc-50 px-6 py-24 font-sans dark:bg-black">
+    <div className="flex flex-1 flex-col items-center justify-center bg-zinc-50 px-6 py-20 font-sans dark:bg-black">
       <main className="flex w-full max-w-2xl flex-col items-center gap-8 text-center">
         <span className="rounded-full border border-emerald-600/30 bg-emerald-600/10 px-4 py-1 text-sm font-medium text-emerald-700 dark:text-emerald-400">
-          ⛏️ Powered by mc-api.io
+          Powered by mc-api.io
         </span>
 
         <h1 className="text-4xl font-bold tracking-tight text-black sm:text-5xl dark:text-zinc-50">
