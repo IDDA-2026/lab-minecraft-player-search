@@ -1,0 +1,33 @@
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+    padding: 0.6rem 2rem;
+    background-color: #065f46; 
+    border-bottom: 1px solid #047857; 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbarLink {
+    color: #d1fae5; 
+
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.6rem 1rem;
+    border-radius: 0.5rem;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.navbarLink:hover {
+    background-color: #047857;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.navbarLink:active {
+    transform: translateY(0);
+}
